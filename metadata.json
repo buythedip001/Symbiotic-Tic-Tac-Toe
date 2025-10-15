@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Symbiotic Tic-Tac-Toe",
+  "description": "A classic Tic-Tac-Toe game where you play against a symbiotic AI opponent powered by the Gemini API. The AI provides a challenging yet engaging experience, playing optimally to win or draw.",
+  "requestFramePermissions": []
+}
